@@ -1,0 +1,10 @@
+# NEVER commit credentials. The skill reads them from $HOME, never from the repo.
+*.json
+*oauth*
+*.pem
+*.key
+.env
+.env.*
+
+# Per-install, site-specific overlay. Never commit — see SKILL.md.
+LOCAL.md
